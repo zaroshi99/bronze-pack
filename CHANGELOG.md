@@ -1,3 +1,4 @@
 # Changelog
 
 - 2025-05-03: improve error handling in deploy script
+- 2025-05-04: bump dependency versions
