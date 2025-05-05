@@ -4,3 +4,4 @@
 - 2025-05-04: bump dependency versions
 - 2025-05-04: fix mint logic edge case
 - 2025-05-04: bump dependency versions
+- 2025-05-05: update README with setup instructions
