@@ -6,3 +6,4 @@
 - 2025-05-04: bump dependency versions
 - 2025-05-05: update README with setup instructions
 - 2025-05-05: refactor contract for gas efficiency
+- 2025-05-05: add metadata generation script
