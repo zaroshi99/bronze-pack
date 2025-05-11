@@ -8,3 +8,4 @@
 - 2025-05-05: refactor contract for gas efficiency
 - 2025-05-05: add metadata generation script
 - 2025-05-08: update license headers
+- 2025-05-11: style landing page
