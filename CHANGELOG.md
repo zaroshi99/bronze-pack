@@ -13,3 +13,4 @@
 - 2025-05-11: add .env.example
 - 2025-05-13: clean up unused imports
 - 2025-05-13: update README with setup instructions
+- 2025-05-14: fix royalty calculation
