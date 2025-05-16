@@ -15,3 +15,4 @@
 - 2025-05-13: update README with setup instructions
 - 2025-05-14: fix royalty calculation
 - 2025-05-14: document deployment steps
+- 2025-05-16: add whitelist merkle verification
