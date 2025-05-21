@@ -16,3 +16,4 @@
 - 2025-05-14: fix royalty calculation
 - 2025-05-14: document deployment steps
 - 2025-05-16: add whitelist merkle verification
+- 2025-05-21: add metadata generation script
