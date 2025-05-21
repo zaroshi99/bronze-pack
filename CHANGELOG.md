@@ -18,3 +18,4 @@
 - 2025-05-16: add whitelist merkle verification
 - 2025-05-21: add metadata generation script
 - 2025-05-21: add .env.example
+- 2025-05-21: document deployment steps
