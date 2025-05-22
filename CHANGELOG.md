@@ -19,3 +19,4 @@
 - 2025-05-21: add metadata generation script
 - 2025-05-21: add .env.example
 - 2025-05-21: document deployment steps
+- 2025-05-22: add .env.example
