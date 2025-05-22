@@ -21,3 +21,4 @@
 - 2025-05-21: document deployment steps
 - 2025-05-22: add .env.example
 - 2025-05-22: reduce contract size
+- 2025-05-22: add frontend skeleton
