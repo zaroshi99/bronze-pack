@@ -23,3 +23,4 @@
 - 2025-05-22: reduce contract size
 - 2025-05-22: add frontend skeleton
 - 2025-05-26: add batch mint support
+- 2025-05-26: tweak gas limits in config
