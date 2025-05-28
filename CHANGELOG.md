@@ -27,3 +27,4 @@
 - 2025-05-26: add batch mint support
 - 2025-05-28: improve error handling in deploy script
 - 2025-05-28: add frontend skeleton
+- 2025-05-28: add tests for the allowlist
