@@ -26,3 +26,4 @@
 - 2025-05-26: tweak gas limits in config
 - 2025-05-26: add batch mint support
 - 2025-05-28: improve error handling in deploy script
+- 2025-05-28: add frontend skeleton
