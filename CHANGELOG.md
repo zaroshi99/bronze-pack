@@ -31,3 +31,4 @@
 - 2025-06-02: style landing page
 - 2025-06-03: update license headers
 - 2025-06-03: tweak gas limits in config
+- 2025-06-04: add collection config
