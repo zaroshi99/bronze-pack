@@ -32,3 +32,4 @@
 - 2025-06-03: update license headers
 - 2025-06-03: tweak gas limits in config
 - 2025-06-04: add collection config
+- 2025-06-04: fix nonce handling in mint
