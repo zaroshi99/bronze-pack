@@ -36,3 +36,4 @@
 - 2025-06-04: add events for tracking
 - 2025-06-08: configure hardhat network
 - 2025-06-08: document deployment steps
+- 2025-06-08: document deployment steps
