@@ -38,3 +38,4 @@
 - 2025-06-08: document deployment steps
 - 2025-06-08: document deployment steps
 - 2025-06-09: fix mint logic edge case
+- 2025-06-09: add metadata generation script
