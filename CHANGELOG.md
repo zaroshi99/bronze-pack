@@ -37,3 +37,4 @@
 - 2025-06-08: configure hardhat network
 - 2025-06-08: document deployment steps
 - 2025-06-08: document deployment steps
+- 2025-06-09: fix mint logic edge case
