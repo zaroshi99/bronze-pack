@@ -43,3 +43,4 @@
 - 2025-06-25: add initial project scaffold
 - 2025-06-25: document deployment steps
 - 2025-06-27: tweak gas limits in config
+- 2025-06-27: add batch mint support
