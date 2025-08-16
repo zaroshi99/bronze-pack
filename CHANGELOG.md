@@ -44,3 +44,4 @@
 - 2025-06-25: document deployment steps
 - 2025-06-27: tweak gas limits in config
 - 2025-06-27: add batch mint support
+- 2025-08-16: optimize tokenURI loop
