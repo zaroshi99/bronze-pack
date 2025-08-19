@@ -48,3 +48,4 @@
 - 2025-08-18: reduce contract size
 - 2025-08-18: update README with setup instructions
 - 2025-08-19: document deployment steps
+- 2025-08-19: reduce contract size
