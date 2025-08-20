@@ -50,3 +50,4 @@
 - 2025-08-19: document deployment steps
 - 2025-08-19: reduce contract size
 - 2025-08-19: add metadata generation script
+- 2025-08-20: fix nonce handling in mint
