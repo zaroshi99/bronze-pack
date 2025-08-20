@@ -52,3 +52,4 @@
 - 2025-08-19: add metadata generation script
 - 2025-08-20: fix nonce handling in mint
 - 2025-08-20: add tests for the allowlist
+- 2025-08-20: add tests for the allowlist
