@@ -53,3 +53,4 @@
 - 2025-08-20: fix nonce handling in mint
 - 2025-08-20: add tests for the allowlist
 - 2025-08-20: add tests for the allowlist
+- 2025-08-28: refactor contract for gas efficiency
