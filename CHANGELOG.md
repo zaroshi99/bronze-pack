@@ -56,3 +56,4 @@
 - 2025-08-28: refactor contract for gas efficiency
 - 2025-08-28: add frontend skeleton
 - 2025-08-29: add tests for the allowlist
+- 2025-09-04: style landing page
