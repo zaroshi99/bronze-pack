@@ -59,3 +59,4 @@
 - 2025-09-04: style landing page
 - 2025-09-04: update contract compiler
 - 2025-09-05: add .env.example
+- 2025-09-05: configure hardhat network
